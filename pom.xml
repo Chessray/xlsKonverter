@@ -10,7 +10,7 @@
 
     <properties>
         <javafx-maven-plugin.version>0.0.8</javafx-maven-plugin.version>
-        <javafx.version>25.0.5.1</javafx.version>
+        <javafx.version>28-ea+12</javafx.version>
     </properties>
     <dependencies>
         <dependency>
