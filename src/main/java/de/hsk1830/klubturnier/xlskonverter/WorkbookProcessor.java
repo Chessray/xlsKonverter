@@ -32,12 +32,12 @@ public class WorkbookProcessor {
 	private static String getStringCellContent(final Cell cell) {
 		final String cellValue;
 		switch (cell.getCellType()) {
-			case Cell.CELL_TYPE_NUMERIC:
+			case NUMERIC:
 				cellValue = Integer.valueOf((int) cell.getNumericCellValue()).toString();
 				break;
-			case Cell.CELL_TYPE_FORMULA:
-			case Cell.CELL_TYPE_STRING:
-			case Cell.CELL_TYPE_BLANK:
+			case FORMULA:
+			case STRING:
+			case BLANK:
 				cellValue = cell.getStringCellValue();
 				break;
 			default:
